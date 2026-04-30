@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env/
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Output videos
+output/
+
+# Input videos (optional - recommended if large)
+data/
+sequences/
+*.mp4
+*.avi
+*.jpg
+*.png
+# Logs
+*.log
+
+# Temporary files
+*.tmp
